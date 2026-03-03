@@ -3,5 +3,29 @@
        <title> BBQ Grill </title>
     </head>
     <body> 
-        <img src="bbqfood" alt=" BBQ picture of food"
+        <img src="/assets/timmossholder-bbq.jpg" alt="BBQ picture of food"/>
+        <p> Check out our new meals and deals!</p>
+        <button> Check it out </button>
+        <img src="/assets/timmossholder-bbq.jpg" alt=" picture of meals in season"/>
+        <p> New meals in this season</p>
+        <button> See whats in! </button>
+        <img src="/assets/victoria-shes- bbq kebabs.jpg" alt=" our bbq meals"/>
+        <p> Check out our grilled bbq meals </p>
+        <button> see what you can eat </button>
+        <img src="/assets/kobby-mendez-drinks.jpg" alt="drinks avaliable"/>
+        <p> Check out the drinks we have avaliable</p>
+        <button> See whats in </button>
+        <footer>
+           <ul>
+               <img src="/assets/timmossholder-bbq.jpg" alt="BBQ picture of food"/>
+               <li> bbq pic by Tim Holder</li>
+               <img src="/assets/timmossholder-bbq.jpg" alt=" picture of meals in season"/>
+               <li> drinks pic by Kobby Mendez</li>
+               <img src="/assets/victoria-shes- bbq kebabs.jpg" alt=" our bbq meals"/>
+               <li> bbq kebabs by Victoria </li>
+               <img src="/assets/kobby-mendez-drinks.jpg" alt="drinks avaliable"/>
+               <li> bbq ribs by Jon tyson </li>
+           </ul>
+        </footer>
     </body>
+</html>
